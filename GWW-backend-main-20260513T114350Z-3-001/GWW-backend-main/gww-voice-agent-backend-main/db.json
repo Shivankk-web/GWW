@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Daniel",
+    "address": "8 Demo Street, Melbourne VIC 3000",
+    "phone_number": "+918299609818",
+    "secondary_phone_number": "+918299609817",
+    "dob": "1990-01-01",
+    "email": "saurabhgupta@lyzr.ai",
+    "scheduled_callback": null,
+    "otp": "5008",
+    "otp_count": 2,
+    "portal_mail_sent": false,
+    "fields_updated": [
+      "address"
+    ],
+    "otp_verified": true,
+    "call_outcome": "",
+    "call_back_datetime": ""
+  },
+  {
+    "name": "John",
+    "address": "25 River Road, Footscray VIC 3011",
+    "phone_number": "+61422222222",
+    "secondary_phone_number": "+61567432",
+    "dob": "1985-05-12",
+    "email": "john.smith@example.com",
+    "scheduled_callback": null,
+    "otp": "093527",
+    "otp_count": 0,
+    "otp_verified": false,
+    "fields_updated": [],
+    "portal_mail_sent": false,
+    "call_outcome": null
+  },
+  {
+    "name": "Ava",
+    "address": "88 Waterway Ave, Sunshine VIC 3020",
+    "phone_number": "+61433333333",
+    "secondary_phone_number": "+61567432",
+    "dob": "1993-09-30",
+    "email": "ava.johnson@example.com",
+    "scheduled_callback": null,
+    "otp": null,
+    "otp_count": 0,
+    "otp_verified": false,
+    "fields_updated": [],
+    "portal_mail_sent": false,
+    "call_outcome": null
+  }
+]
